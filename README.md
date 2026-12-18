@@ -5,4 +5,6 @@
   <img alt="github-snake" src="https://raw.githubusercontent.com/Aimsot/Aimsot/output/github-snake.svg">
 </picture>
 
-![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Aimsot&layout=compact&theme=tokyonight)
+<p align="right">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aimsot&layout=compact&theme=tokyonight" alt="Top Langs">
+</p>
